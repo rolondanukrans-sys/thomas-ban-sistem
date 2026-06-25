@@ -1,0 +1,83 @@
+import time
+
+
+print("-------------------------------------")
+print(" THOMAS BANK SYSTEM ")
+print("-------------------------------------")
+
+print("")
+
+print("Selekt a akltion")
+print("1. Login")
+print("2. Exit")
+
+ansvir = input("selekt a aktion")
+time.sleep(1.5)
+ansvir = ansvir
+
+print("")
+
+if ansvir == "1. Login":
+    print("--- AKting -------")
+    time.sleep(2.5)
+
+    print("")
+    print("account paswort")
+
+    paswort = input("enterd paswort")
+
+    print("---- Valitattnon pasvort -----")
+    time.sleep(1.5)
+
+    if paswort == "labuba23":
+        print("account usernma")
+
+        time.sleep(0.5)
+
+        print("")
+        usernme = input("usernmae ender ")
+
+        if usernme == "thomas.disciplit-code":
+            time.sleep(1)
+
+            print("")
+            print("-------- searching akaunt ")
+
+            time.sleep(5)
+
+            print("bank homepage")
+            print("1. Add monkey")
+            print("2. steel monky")
+            print("3. sent verifictin code")
+            print("4. exit")
+
+
+
+    elif paswort == "wrong":
+        print("this acounkt not createddd")
+        
+        print('exiting')
+
+        time.sleep(2.3)
+
+        x = "hi"
+
+        len(x)
+
+elif ansvir == "2. Exit":
+    print('exiting')
+
+    time.sleep(2.3)
+
+    x = "hi"
+
+    len(x)
+
+else:
+    print('exiting')
+
+    time.sleep(2.3)
+
+    x = "hi"
+
+    len(x)
